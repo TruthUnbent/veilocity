@@ -2246,19 +2246,28 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function getVimeoId(url) {
-    if (!url) return null;
-
-    const patterns = [
-      /vimeo\.com\/(?:video\/)?(\d+)/i,
-      /player\.vimeo\.com\/video\/(\d+)/i
-    ];
-
-    for (const pattern of patterns) {
-      const match = url.match(pattern);
-      if (match) return match[1];
+    try {
+      const parsed = new URL(url);
+      if (!/^https?:$/.test(parsed.protocol)) return null;
+      if (parsed.username || parsed.password) return null;
+      if (!["vimeo.com", "www.vimeo.com", "player.vimeo.com"].includes(parsed.hostname)) return null;
+      const match = parsed.pathname.match(/^\/(?:video\/)?(\d+)(?:\/|$)/);
+      return match ? match[1] : null;
+    } catch {
+      return null;
     }
+  }
 
-    return null;
+  function getVimeoWatchUrl(vimeoId, originalUrl) {
+    const parsed = new URL(originalUrl);
+    // Player URLs must open the normal Vimeo watch page, not the embed endpoint.
+    if (parsed.hostname === "player.vimeo.com" || parsed.pathname.startsWith("/video/")) {
+      const hash = parsed.searchParams.get("h");
+      parsed.hostname = "vimeo.com";
+      parsed.pathname = "/" + vimeoId + (hash && /^[a-z0-9]+$/i.test(hash) ? "/" + hash : "");
+      if (hash && /^[a-z0-9]+$/i.test(hash)) parsed.searchParams.delete("h");
+    }
+    return parsed.href;
   }
 
   function findVimeoAnchors(content) {
@@ -2511,36 +2520,56 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function buildVimeoCard(vimeoId, originalUrl) {
+    const watchUrl = getVimeoWatchUrl(vimeoId, originalUrl);
     const wrap = document.createElement("div");
     wrap.className = "veilocity-vimeo-card";
 
-    const iframeWrap = document.createElement("div");
-    iframeWrap.className = "veilocity-vimeo-embed";
+    function watchLink(className, label) {
+      const link = document.createElement("a");
+      link.className = className;
+      link.href = watchUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.setAttribute("aria-label", label);
+      return link;
+    }
 
-    const iframe = document.createElement("iframe");
-    iframe.src = `https://player.vimeo.com/video/${vimeoId}`;
-    iframe.setAttribute("frameborder", "0");
-    iframe.setAttribute("allow", "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media");
-    iframe.setAttribute("allowfullscreen", "");
-    iframe.loading = "lazy";
-    iframe.referrerPolicy = "strict-origin-when-cross-origin";
-    iframe.title = "Vimeo video player";
-
-    iframeWrap.appendChild(iframe);
-    wrap.appendChild(iframeWrap);
-
-    const actions = document.createElement("div");
-    actions.className = "veilocity-vimeo-actions";
-
-    const button = document.createElement("a");
-    button.className = "veilocity-vimeo-button";
-    button.href = originalUrl;
-    button.target = "_blank";
-    button.rel = "noopener noreferrer";
-    button.textContent = "Watch on Vimeo";
-
-    actions.appendChild(button);
-    wrap.appendChild(actions);
+    const popup = watchLink("veilocity-vimeo-play", "Open Vimeo video in a separate player window");
+    const icon = document.createElement("span");
+    icon.className = "veilocity-vimeo-play-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = "▶";
+    const label = document.createElement("span");
+    label.className = "veilocity-vimeo-label";
+    const title = document.createElement("span");
+    title.className = "veilocity-vimeo-title";
+    title.textContent = "Play video";
+    const detail = document.createElement("span");
+    detail.className = "veilocity-vimeo-detail";
+    detail.textContent = "Open player window";
+    label.append(title, detail);
+    popup.append(icon, label);
+    popup.addEventListener("click", event => {
+      // Preserve native link behavior for new tabs, keyboard modifiers, and mobile.
+      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey ||
+          event.metaKey || event.shiftKey || event.altKey ||
+          window.matchMedia("(pointer: coarse)").matches) return;
+      const width = Math.min(960, Math.max(320, screen.availWidth - 40));
+      const height = Math.min(720, Math.max(300, screen.availHeight - 80));
+      let playerWindow;
+      try {
+        playerWindow = window.open("about:blank", "_blank", "popup=yes,width=" + width + ",height=" + height + ",resizable=yes,scrollbars=yes");
+        if (!playerWindow) return; // Blocked: normal target=_blank link is the fallback.
+        playerWindow.opener = null;
+        playerWindow.location.replace(watchUrl);
+      } catch {
+        if (playerWindow) { try { playerWindow.close(); } catch {} }
+        return;
+      }
+      event.preventDefault();
+      try { playerWindow.focus(); } catch {}
+    });
+    wrap.appendChild(popup);
 
     return wrap;
   }
@@ -3029,87 +3058,94 @@ document.addEventListener("DOMContentLoaded", () => {
       display: none !important;
     }
 
-    .veilocity-vimeo-stack {
+    .chatlog .veilocity-vimeo-stack {
       display: grid !important;
-      gap: 12px !important;
-      width: min(720px, 100%) !important;
+      gap: 10px !important;
+      width: min(300px, 100%) !important;
       max-width: 100% !important;
       margin-top: 12px !important;
+      background: transparent !important;
     }
 
-    .veilocity-vimeo-card {
+    .chatlog .veilocity-vimeo-card {
+      display: flex !important;
+      align-items: center !important;
+      flex-wrap: wrap !important;
+      gap: 0 !important;
+      padding: 0 !important;
       width: 100% !important;
       max-width: 100% !important;
-      border-radius: 14px !important;
+      border-radius: 18px !important;
       overflow: hidden !important;
-      border: 1px solid rgba(110, 88, 64, 0.14) !important;
-      background: rgba(255, 246, 233, 0.85) !important;
-      box-shadow:
-        inset 0 1px 0 rgba(255,255,255,0.35),
-        0 8px 24px rgba(60, 51, 44, 0.18) !important;
+      border: 1px solid #d9c5aa !important;
+      background: linear-gradient(135deg, #fffaf1, #f6ead8) !important;
+      box-shadow: 0 4px 12px rgba(60, 51, 44, 0.09), inset 0 1px 0 #fffdf8 !important;
       box-sizing: border-box !important;
     }
 
-    .veilocity-vimeo-embed {
-      position: relative !important;
-      width: 100% !important;
-      aspect-ratio: 16 / 9 !important;
-      background: #000 !important;
-    }
-
-    .veilocity-vimeo-embed iframe {
-      position: absolute !important;
-      inset: 0 !important;
-      width: 100% !important;
-      height: 100% !important;
-      display: block !important;
-      border: 0 !important;
-      background: #000 !important;
-    }
-
-    .veilocity-vimeo-actions {
+    .chatlog .veilocity-vimeo-card .veilocity-vimeo-play {
       display: flex !important;
-      justify-content: flex-end !important;
-      padding: 10px 12px !important;
-      background: linear-gradient(180deg, rgba(255, 244, 230, 0.95), rgba(244, 228, 205, 0.98)) !important;
-      border-top: 1px solid rgba(110, 88, 64, 0.12) !important;
-    }
-
-    .veilocity-vimeo-button,
-    .veilocity-vimeo-button:link,
-    .veilocity-vimeo-button:visited {
-      display: inline-flex !important;
+      flex: 1 1 100% !important;
+      min-width: 0 !important;
       align-items: center !important;
-      justify-content: center !important;
-      padding: 9px 12px !important;
-      border-radius: 999px !important;
-      border: 1px solid rgba(110, 88, 64, 0.16) !important;
-      background: rgba(250, 239, 223, 0.92) !important;
-      color: var(--accent-3) !important;
-      -webkit-text-fill-color: var(--accent-3) !important;
+      gap: 12px !important;
+      min-height: 62px !important;
+      padding: 12px 16px !important;
+      border-radius: 17px !important;
+      background: transparent !important;
+      color: #24635f !important;
+      -webkit-text-fill-color: #24635f !important;
       text-decoration: none !important;
-      font-size: 0.84rem !important;
+      box-sizing: border-box !important;
+      transition: background .18s ease !important;
+    }
+
+    .chatlog .veilocity-vimeo-card .veilocity-vimeo-play-icon {
+      display: inline-grid !important;
+      place-items: center !important;
+      flex: 0 0 46px !important;
+      width: 46px !important;
+      height: 46px !important;
+      border-radius: 50% !important;
+      background: linear-gradient(145deg, #438d83, #24635f) !important;
+      box-shadow: 0 3px 8px #24635f30, inset 0 1px 0 #ffffff40 !important;
+      color: #fff !important;
+      -webkit-text-fill-color: #fff !important;
+      font-size: 19px !important;
       line-height: 1 !important;
-      box-shadow: 0 2px 8px rgba(60, 51, 44, 0.06) !important;
-      white-space: nowrap;
-      transition:
-        background 0.15s ease,
-        border-color 0.15s ease,
-        box-shadow 0.15s ease,
-        transform 0.08s ease !important;
+      text-indent: 2px !important;
     }
 
-    .veilocity-vimeo-button:hover,
-    .veilocity-vimeo-button:focus {
-      text-decoration: none !important;
-      background: rgba(252, 240, 223, 0.98) !important;
-      border-color: rgba(216, 106, 60, 0.24) !important;
-      box-shadow: 0 4px 10px rgba(240, 138, 43, 0.08) !important;
-      transform: translateY(-1px) !important;
+    .chatlog .veilocity-vimeo-card .veilocity-vimeo-label {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      gap: 4px !important;
+      min-width: 0 !important;
+      line-height: 1.2 !important;
     }
 
-    .veilocity-vimeo-button:active {
-      transform: translateY(0) !important;
+    .chatlog .veilocity-vimeo-card .veilocity-vimeo-title {
+      font-size: 1.05rem !important;
+      font-weight: 750 !important;
+      color: #24635f !important;
+      -webkit-text-fill-color: #24635f !important;
+    }
+
+    .chatlog .veilocity-vimeo-card .veilocity-vimeo-detail {
+      font-size: .76rem !important;
+      font-weight: 500 !important;
+      color: #766c5b !important;
+      -webkit-text-fill-color: #766c5b !important;
+    }
+
+    .chatlog .veilocity-vimeo-card .veilocity-vimeo-play:hover {
+      background: #e2eae0 !important;
+    }
+
+    .chatlog .veilocity-vimeo-card .veilocity-vimeo-play:focus-visible {
+      outline: 2px solid #307b78 !important;
+      outline-offset: -3px !important;
     }
 
     .preamble {
@@ -3441,35 +3477,32 @@ document.addEventListener("DOMContentLoaded", () => {
         box-sizing: border-box !important;
       }
 
-      /* Vimeo */
-      .veilocity-vimeo-stack,
-      .veilocity-vimeo-card {
-        width: 100% !important;
-        max-width: 100% !important;
-      }
-
-      .veilocity-vimeo-stack {
-        gap: 10px !important;
+      /* Vimeo: compact controls that wrap naturally on narrow screens. */
+      .chatlog .veilocity-vimeo-stack {
+        width: min(300px, 100%) !important;
+        gap: 8px !important;
         margin-top: 10px !important;
       }
 
-      .veilocity-vimeo-card {
-        border-radius: 10px !important;
+      .chatlog .veilocity-vimeo-card {
+        border-radius: 15px !important;
+        gap: 0 !important;
+        padding: 0 !important;
       }
 
-      .veilocity-vimeo-embed {
-        width: 100% !important;
-        aspect-ratio: 16 / 9 !important;
+      .chatlog .veilocity-vimeo-card .veilocity-vimeo-play {
+        flex-basis: 100% !important;
+        min-height: 58px !important;
+        gap: 9px !important;
+        padding: 10px 12px !important;
+        border-radius: 14px !important;
       }
 
-      .veilocity-vimeo-actions {
-        padding: 8px !important;
-      }
-
-      .veilocity-vimeo-button {
-        width: 100% !important;
-        min-height: 42px !important;
-        box-sizing: border-box !important;
+      .chatlog .veilocity-vimeo-card .veilocity-vimeo-play-icon {
+        flex-basis: 40px !important;
+        width: 40px !important;
+        height: 40px !important;
+        font-size: 17px !important;
       }
 
       /* Images and video */
@@ -3817,9 +3850,7 @@ document.addEventListener("DOMContentLoaded", () => {
     .chatlog__message-group .chatlog__attachment-generic,
     .chatlog__message-group .mp3-download,
     .chatlog__message-group .post-return-link,
-    .chatlog__message-group .contact-btn,
-    .chatlog__message-group .veilocity-vimeo-card,
-    .chatlog__message-group .veilocity-vimeo-stack {
+    .chatlog__message-group .contact-btn {
       background: rgba(255, 246, 233, 0.85) !important;
     }
 
@@ -3908,11 +3939,7 @@ document.addEventListener("DOMContentLoaded", () => {
     .veilocity-vimeo-stack,
     .veilocity-vimeo-stack:hover,
     .veilocity-vimeo-stack:focus,
-    .veilocity-vimeo-stack:active,
-    .veilocity-vimeo-button,
-    .veilocity-vimeo-button:hover,
-    .veilocity-vimeo-button:focus,
-    .veilocity-vimeo-button:active {
+    .veilocity-vimeo-stack:active {
       filter: none !important;
     }
 
