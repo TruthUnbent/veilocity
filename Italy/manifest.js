@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Italy"] = {
   "version": "",
   "flag": "Italian Flag.png",
   "primary_html": "Italy.html",
-  "description": "Italy portable archive",
+  "description": "Italy online archive",
   "item_count": 3,
   "files": [
     "Italian Flag.png",

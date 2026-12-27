@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Sweden"] = {
   "version": "",
   "flag": "Sweden Flag.png",
   "primary_html": "Sweden.html",
-  "description": "Sweden portable archive",
+  "description": "Sweden online archive",
   "item_count": 3,
   "files": [
     "Sweden Flag.png",

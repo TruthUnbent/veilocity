@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Greece"] = {
   "version": "",
   "flag": "Greece Flag.png",
   "primary_html": "Greece.html",
-  "description": "Greece portable archive",
+  "description": "Greece online archive",
   "item_count": 3,
   "files": [
     "Greece Flag.png",

@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Georgia"] = {
   "version": "",
   "flag": "Georgia Flag.png",
   "primary_html": "Georgia.html",
-  "description": "Georgia portable archive",
+  "description": "Georgia online archive",
   "item_count": 3,
   "files": [
     "Georgia Flag.png",

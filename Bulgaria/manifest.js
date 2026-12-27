@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Bulgaria"] = {
   "version": "",
   "flag": "Bulgaria Flag.png",
   "primary_html": "Bulgaria.html",
-  "description": "Bulgaria portable archive",
+  "description": "Bulgaria online archive",
   "item_count": 3,
   "files": [
     "Bulgaria Flag.png",

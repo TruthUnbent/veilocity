@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Korea"] = {
   "version": "",
   "flag": "Korea Flag.png",
   "primary_html": "Korea.html",
-  "description": "Korea portable archive",
+  "description": "Korea online archive",
   "item_count": 3,
   "files": [
     "Korea Flag.png",

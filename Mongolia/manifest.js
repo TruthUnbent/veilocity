@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Mongolia"] = {
   "version": "",
   "flag": "Mongolia Flag.png",
   "primary_html": "Mongolia.html",
-  "description": "Mongolia portable archive",
+  "description": "Mongolia online archive",
   "item_count": 3,
   "files": [
     "Mongolia Flag.png",

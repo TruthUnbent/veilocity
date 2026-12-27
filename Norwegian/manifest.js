@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Norwegian"] = {
   "version": "",
   "flag": "Norwegian Flag.png",
   "primary_html": "Norwegian.html",
-  "description": "Norwegian portable archive",
+  "description": "Norwegian online archive",
   "item_count": 3,
   "files": [
     "Norwegian Flag.png",

@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Indonesian"] = {
   "version": "",
   "flag": "Indonesian Flag.png",
   "primary_html": "Indonesian.html",
-  "description": "Indonesian portable archive",
+  "description": "Indonesian online archive",
   "item_count": 3,
   "files": [
     "Indonesian Flag.png",

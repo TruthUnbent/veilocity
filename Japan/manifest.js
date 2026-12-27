@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Japan"] = {
   "version": "",
   "flag": "Japan Flag.png",
   "primary_html": "Japan.html",
-  "description": "Japan portable archive",
+  "description": "Japan online archive",
   "item_count": 3,
   "files": [
     "Japan Flag.png",

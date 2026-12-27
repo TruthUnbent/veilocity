@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Iceland"] = {
   "version": "",
   "flag": "Iceland Flag.png",
   "primary_html": "Iceland.html",
-  "description": "Iceland portable archive",
+  "description": "Iceland online archive",
   "item_count": 3,
   "files": [
     "Iceland Flag.png",

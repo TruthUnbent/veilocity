@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Nepal"] = {
   "version": "",
   "flag": "Nepal Flag.png",
   "primary_html": "Nepal.html",
-  "description": "Nepal portable archive",
+  "description": "Nepal online archive",
   "item_count": 3,
   "files": [
     "Nepal Flag.png",

@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Ukraine"] = {
   "version": "",
   "flag": "Ukraine Flag.png",
   "primary_html": "Ukraine.html",
-  "description": "Ukraine portable archive",
+  "description": "Ukraine online archive",
   "item_count": 3,
   "files": [
     "Ukraine Flag.png",

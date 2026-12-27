@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Hebrew"] = {
   "version": "",
   "flag": "Hebrew Flag.png",
   "primary_html": "Hebrew.html",
-  "description": "Hebrew portable archive",
+  "description": "Hebrew online archive",
   "item_count": 3,
   "files": [
     "Hebrew Flag.png",

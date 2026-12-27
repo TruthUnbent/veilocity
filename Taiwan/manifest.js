@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Taiwan"] = {
   "version": "",
   "flag": "Taiwan Flag.png",
   "primary_html": "Taiwan.html",
-  "description": "Taiwan portable archive",
+  "description": "Taiwan online archive",
   "item_count": 3,
   "files": [
     "Taiwan Flag.png",

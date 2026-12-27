@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Romanian"] = {
   "version": "",
   "flag": "Romania Flag.png",
   "primary_html": "Romanian.html",
-  "description": "Romanian portable archive",
+  "description": "Romanian online archive",
   "item_count": 3,
   "files": [
     "Romania Flag.png",

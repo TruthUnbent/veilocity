@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Bosnia"] = {
   "version": "",
   "flag": "Bosnia Flag.png",
   "primary_html": "Bosnia.html",
-  "description": "Bosnia portable archive",
+  "description": "Bosnia online archive",
   "item_count": 3,
   "files": [
     "Bosnia Flag.png",

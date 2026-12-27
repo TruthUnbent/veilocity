@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Afrikaans"] = {
   "version": "",
   "flag": "Afrikaans Flag.png",
   "primary_html": "Afrikaans.html",
-  "description": "Afrikaans portable archive",
+  "description": "Afrikaans online archive",
   "item_count": 3,
   "files": [
     "Afrikaans Flag.png",

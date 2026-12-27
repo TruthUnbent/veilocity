@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Ethiopia"] = {
   "version": "",
   "flag": "Ethiopia Flag.png",
   "primary_html": "Ethiopia.html",
-  "description": "Ethiopia portable archive",
+  "description": "Ethiopia online archive",
   "item_count": 3,
   "files": [
     "Ethiopia Flag.png",

@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Russian"] = {
   "version": "",
   "flag": "Russian Flag.png",
   "primary_html": "Russian.html",
-  "description": "Russian portable archive",
+  "description": "Russian online archive",
   "item_count": 3,
   "files": [
     "Russian Flag.png",

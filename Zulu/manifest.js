@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Zulu"] = {
   "version": "",
   "flag": "Zulu Flag.png",
   "primary_html": "Zulu.html",
-  "description": "Zulu portable archive",
+  "description": "Zulu online archive",
   "item_count": 3,
   "files": [
     "Zulu Flag.png",

@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Vietnam"] = {
   "version": "",
   "flag": "Vietnam Flag.png",
   "primary_html": "Vietnam.html",
-  "description": "Vietnam portable archive",
+  "description": "Vietnam online archive",
   "item_count": 3,
   "files": [
     "Vietnam Flag.png",

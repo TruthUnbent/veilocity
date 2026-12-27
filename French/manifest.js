@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["French"] = {
   "version": "",
   "flag": "France Flag.png",
   "primary_html": "French.html",
-  "description": "French portable archive",
+  "description": "French online archive",
   "item_count": 3,
   "files": [
     "France Flag.png",

@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Turkey"] = {
   "version": "",
   "flag": "Turkey Flag.png",
   "primary_html": "Turkey.html",
-  "description": "Turkey portable archive",
+  "description": "Turkey online archive",
   "item_count": 3,
   "files": [
     "Turkey Flag.png",

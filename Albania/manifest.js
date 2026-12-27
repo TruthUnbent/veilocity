@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Albania"] = {
   "version": "",
   "flag": "Albania Flag.png",
   "primary_html": "Albania.html",
-  "description": "Albania portable archive",
+  "description": "Albania online archive",
   "item_count": 3,
   "files": [
     "Albania Flag.png",

@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Iran"] = {
   "version": "",
   "flag": "Iran Flag.png",
   "primary_html": "Iran.html",
-  "description": "Iran portable archive",
+  "description": "Iran online archive",
   "item_count": 3,
   "files": [
     "Iran Flag.png",

@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Philippines"] = {
   "version": "",
   "flag": "Philippines Flag.png",
   "primary_html": "Philippines.html",
-  "description": "Philippines portable archive",
+  "description": "Philippines online archive",
   "item_count": 3,
   "files": [
     "Philippines Flag.png",

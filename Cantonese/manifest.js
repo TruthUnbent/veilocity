@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Cantonese"] = {
   "version": "",
   "flag": "Cantonese Flag.png",
   "primary_html": "Cantonese.html",
-  "description": "Cantonese portable archive",
+  "description": "Cantonese online archive",
   "item_count": 3,
   "files": [
     "Cantonese Flag.png",

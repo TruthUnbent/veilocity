@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Portuguese-Brazil"] = {
   "version": "",
   "flag": "Portuguese Flag.png",
   "primary_html": "Portuguese-Brazil.html",
-  "description": "Portuguese-Brazil portable archive",
+  "description": "Portuguese-Brazil online archive",
   "item_count": 3,
   "files": [
     "Portuguese Flag.png",

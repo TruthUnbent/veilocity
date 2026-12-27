@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Czech-Republic"] = {
   "version": "",
   "flag": "Czech-Republic Flag.png",
   "primary_html": "Czech-Republic.html",
-  "description": "Czech-Republic portable archive",
+  "description": "Czech-Republic online archive",
   "item_count": 3,
   "files": [
     "Czech-Republic Flag.png",

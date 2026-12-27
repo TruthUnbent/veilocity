@@ -5,7 +5,7 @@ window.VEILOCITY_MANIFESTS["Mandarin"] = {
   "version": "",
   "flag": "Mandarin Flag.png",
   "primary_html": "Mandarin.html",
-  "description": "Mandarin portable archive",
+  "description": "Mandarin online archive",
   "item_count": 3,
   "files": [
     "Mandarin Flag.png",
