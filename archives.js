@@ -88,5 +88,335 @@ window.VEILOCITY_ARCHIVES = {
     "Ukraine": "web_flags/Ukraine-48bf6e8f8c52b3fd.webp",
     "Vietnam": "web_flags/Vietnam-e1578b968626f239.webp",
     "Zulu": "web_flags/Zulu-6c225afd521267c8.webp"
-  }
+  },
+  "homepage_cards": [
+    {
+      "folder": "Afrikaans",
+      "name": "Afrikaans",
+      "ver": "",
+      "flag": "Afrikaans Flag.png",
+      "primary": "Afrikaans.html",
+      "search": "afrikaans afrikaans  afrikaans afrikaans online archive afrikaans.html"
+    },
+    {
+      "folder": "Albania",
+      "name": "Albania",
+      "ver": "",
+      "flag": "Albania Flag.png",
+      "primary": "Albania.html",
+      "search": "albania albania  albania albania online archive albania.html"
+    },
+    {
+      "folder": "Arabic",
+      "name": "Arabic",
+      "ver": "",
+      "flag": "Arabic Flag.png",
+      "primary": "Arabic.html",
+      "search": "arabic arabic  arabic arabic online archive arabic.html"
+    },
+    {
+      "folder": "Bosnia",
+      "name": "Bosnia",
+      "ver": "",
+      "flag": "Bosnia Flag.png",
+      "primary": "Bosnia.html",
+      "search": "bosnia bosnia  bosnia bosnia online archive bosnia.html"
+    },
+    {
+      "folder": "Bulgaria",
+      "name": "Bulgaria",
+      "ver": "",
+      "flag": "Bulgaria Flag.png",
+      "primary": "Bulgaria.html",
+      "search": "bulgaria bulgaria  bulgaria bulgaria online archive bulgaria.html"
+    },
+    {
+      "folder": "Cantonese",
+      "name": "Cantonese",
+      "ver": "",
+      "flag": "Cantonese Flag.png",
+      "primary": "Cantonese.html",
+      "search": "cantonese cantonese  cantonese cantonese online archive cantonese.html"
+    },
+    {
+      "folder": "Czech-Republic",
+      "name": "Czech-Republic",
+      "ver": "",
+      "flag": "Czech-Republic Flag.png",
+      "primary": "Czech-Republic.html",
+      "search": "czech-republic czech-republic  czech-republic czech-republic online archive czech-republic.html"
+    },
+    {
+      "folder": "Danish",
+      "name": "Danish",
+      "ver": "",
+      "flag": "Danish Flag.png",
+      "primary": "Danish.html",
+      "search": "danish danish  danish danish online archive danish.html"
+    },
+    {
+      "folder": "Dutch",
+      "name": "Dutch",
+      "ver": "",
+      "flag": "Dutch Flag.png",
+      "primary": "Dutch.html",
+      "search": "dutch dutch  dutch dutch online archive dutch.html"
+    },
+    {
+      "folder": "English",
+      "name": "English",
+      "ver": "",
+      "flag": "English Flag.png",
+      "primary": "English.html",
+      "search": "english english  english english online archive english.html"
+    },
+    {
+      "folder": "Ethiopia",
+      "name": "Ethiopia",
+      "ver": "",
+      "flag": "Ethiopia Flag.png",
+      "primary": "Ethiopia.html",
+      "search": "ethiopia ethiopia  ethiopia ethiopia online archive ethiopia.html"
+    },
+    {
+      "folder": "French",
+      "name": "French",
+      "ver": "",
+      "flag": "France Flag.png",
+      "primary": "French.html",
+      "search": "french french  french french online archive french.html"
+    },
+    {
+      "folder": "Georgia",
+      "name": "Georgia",
+      "ver": "",
+      "flag": "Georgia Flag.png",
+      "primary": "Georgia.html",
+      "search": "georgia georgia  georgia georgia online archive georgia.html"
+    },
+    {
+      "folder": "German",
+      "name": "German",
+      "ver": "",
+      "flag": "Germany Flag.png",
+      "primary": "German.html",
+      "search": "german german  german german online archive german.html"
+    },
+    {
+      "folder": "Greece",
+      "name": "Greece",
+      "ver": "",
+      "flag": "Greece Flag.png",
+      "primary": "Greece.html",
+      "search": "greece greece  greece greece online archive greece.html"
+    },
+    {
+      "folder": "Hebrew",
+      "name": "Hebrew",
+      "ver": "",
+      "flag": "Hebrew Flag.png",
+      "primary": "Hebrew.html",
+      "search": "hebrew hebrew  hebrew hebrew online archive hebrew.html"
+    },
+    {
+      "folder": "Hindi",
+      "name": "Hindi",
+      "ver": "",
+      "flag": "Hindi Flag.png",
+      "primary": "Hindi.html",
+      "search": "hindi hindi  hindi hindi online archive hindi.html"
+    },
+    {
+      "folder": "Iceland",
+      "name": "Iceland",
+      "ver": "",
+      "flag": "Iceland Flag.png",
+      "primary": "Iceland.html",
+      "search": "iceland iceland  iceland iceland online archive iceland.html"
+    },
+    {
+      "folder": "Indonesian",
+      "name": "Indonesian",
+      "ver": "",
+      "flag": "Indonesian Flag.png",
+      "primary": "Indonesian.html",
+      "search": "indonesian indonesian  indonesian indonesian online archive indonesian.html"
+    },
+    {
+      "folder": "Iran",
+      "name": "Iran",
+      "ver": "",
+      "flag": "Iran Flag.png",
+      "primary": "Iran.html",
+      "search": "iran iran  iran iran online archive iran.html"
+    },
+    {
+      "folder": "Italy",
+      "name": "Italy",
+      "ver": "",
+      "flag": "Italian Flag.png",
+      "primary": "Italy.html",
+      "search": "italy italy  italy italy online archive italy.html"
+    },
+    {
+      "folder": "Japan",
+      "name": "Japan",
+      "ver": "",
+      "flag": "Japan Flag.png",
+      "primary": "Japan.html",
+      "search": "japan japan  japan japan online archive japan.html"
+    },
+    {
+      "folder": "Korea",
+      "name": "Korea",
+      "ver": "",
+      "flag": "Korea Flag.png",
+      "primary": "Korea.html",
+      "search": "korea korea  korea korea online archive korea.html"
+    },
+    {
+      "folder": "Mandarin",
+      "name": "Mandarin",
+      "ver": "",
+      "flag": "Mandarin Flag.png",
+      "primary": "Mandarin.html",
+      "search": "mandarin mandarin  mandarin mandarin online archive mandarin.html"
+    },
+    {
+      "folder": "Mongolia",
+      "name": "Mongolia",
+      "ver": "",
+      "flag": "Mongolia Flag.png",
+      "primary": "Mongolia.html",
+      "search": "mongolia mongolia  mongolia mongolia online archive mongolia.html"
+    },
+    {
+      "folder": "Nepal",
+      "name": "Nepal",
+      "ver": "",
+      "flag": "Nepal Flag.png",
+      "primary": "Nepal.html",
+      "search": "nepal nepal  nepal nepal online archive nepal.html"
+    },
+    {
+      "folder": "Norwegian",
+      "name": "Norwegian",
+      "ver": "",
+      "flag": "Norwegian Flag.png",
+      "primary": "Norwegian.html",
+      "search": "norwegian norwegian  norwegian norwegian online archive norwegian.html"
+    },
+    {
+      "folder": "Philippines",
+      "name": "Philippines",
+      "ver": "",
+      "flag": "Philippines Flag.png",
+      "primary": "Philippines.html",
+      "search": "philippines philippines  philippines philippines online archive philippines.html"
+    },
+    {
+      "folder": "Polish",
+      "name": "Polish",
+      "ver": "",
+      "flag": "Polish Flag.png",
+      "primary": "Polish.html",
+      "search": "polish polish  polish polish online archive polish.html"
+    },
+    {
+      "folder": "Portuguese-Brazil",
+      "name": "Portuguese-Brazil",
+      "ver": "",
+      "flag": "Portuguese Flag.png",
+      "primary": "Portuguese-Brazil.html",
+      "search": "portuguese-brazil portuguese-brazil  portuguese-brazil portuguese-brazil online archive portuguese-brazil.html"
+    },
+    {
+      "folder": "Romanian",
+      "name": "Romanian",
+      "ver": "",
+      "flag": "Romania Flag.png",
+      "primary": "Romanian.html",
+      "search": "romanian romanian  romanian romanian online archive romanian.html"
+    },
+    {
+      "folder": "Russian",
+      "name": "Russian",
+      "ver": "",
+      "flag": "Russian Flag.png",
+      "primary": "Russian.html",
+      "search": "russian russian  russian russian online archive russian.html"
+    },
+    {
+      "folder": "Slovenian",
+      "name": "Slovenian",
+      "ver": "",
+      "flag": "Slovenia Flag.png",
+      "primary": "Slovenian.html",
+      "search": "slovenian slovenian  slovenian slovenian online archive slovenian.html"
+    },
+    {
+      "folder": "Spanish",
+      "name": "Spanish",
+      "ver": "",
+      "flag": "Spanish Flag.png",
+      "primary": "Spanish.html",
+      "search": "spanish spanish  spanish spanish online archive spanish.html"
+    },
+    {
+      "folder": "Sweden",
+      "name": "Sweden",
+      "ver": "",
+      "flag": "Sweden Flag.png",
+      "primary": "Sweden.html",
+      "search": "sweden sweden  sweden sweden online archive sweden.html"
+    },
+    {
+      "folder": "Taiwan",
+      "name": "Taiwan",
+      "ver": "",
+      "flag": "Taiwan Flag.png",
+      "primary": "Taiwan.html",
+      "search": "taiwan taiwan  taiwan taiwan online archive taiwan.html"
+    },
+    {
+      "folder": "Thailand",
+      "name": "Thailand",
+      "ver": "",
+      "flag": "Thailand Flag.png",
+      "primary": "Thailand.html",
+      "search": "thailand thailand  thailand thailand online archive thailand.html"
+    },
+    {
+      "folder": "Turkey",
+      "name": "Turkey",
+      "ver": "",
+      "flag": "Turkey Flag.png",
+      "primary": "Turkey.html",
+      "search": "turkey turkey  turkey turkey online archive turkey.html"
+    },
+    {
+      "folder": "Ukraine",
+      "name": "Ukraine",
+      "ver": "",
+      "flag": "Ukraine Flag.png",
+      "primary": "Ukraine.html",
+      "search": "ukraine ukraine  ukraine ukraine online archive ukraine.html"
+    },
+    {
+      "folder": "Vietnam",
+      "name": "Vietnam",
+      "ver": "",
+      "flag": "Vietnam Flag.png",
+      "primary": "Vietnam.html",
+      "search": "vietnam vietnam  vietnam vietnam online archive vietnam.html"
+    },
+    {
+      "folder": "Zulu",
+      "name": "Zulu",
+      "ver": "",
+      "flag": "Zulu Flag.png",
+      "primary": "Zulu.html",
+      "search": "zulu zulu  zulu zulu online archive zulu.html"
+    }
+  ]
 };
