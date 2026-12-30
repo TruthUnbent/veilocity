@@ -23163,3 +23163,137 @@ Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/
 
 ===== Discord Export Finished: 2026-10-16 15:39:11.181677 =====
 Completed: 42 | Skipped: 0 | Failed: 0
+
+===== Discord Export Started: 2026-12-29 19:23:48.462711 =====
+Script directory: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader
+Output directory: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity
+Exporter: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/1_Program/DiscordChatExporter.Cli
+[2026-12-29 19:23:48.463304] START: ENGLISH - Court - 1466356241738760202 (Attempt 1/3)
+[2026-12-29 19:23:54.025634] SUCCESS: ENGLISH - Court
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/ENGLISH - Court/ENGLISH - Court.html
+[2026-12-29 19:23:57.026151] START: Spanish - 1468677640213889212 (Attempt 1/3)
+[2026-12-29 19:24:00.205595] SUCCESS: Spanish
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Spanish/Spanish.html
+[2026-12-29 19:24:03.206113] START: Afrikaans - 1469246579759386728 (Attempt 1/3)
+[2026-12-29 19:24:06.107352] SUCCESS: Afrikaans
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Afrikaans/Afrikaans.html
+[2026-12-29 19:24:09.107926] START: Albania - 1468687486141206780 (Attempt 1/3)
+[2026-12-29 19:24:12.126308] SUCCESS: Albania
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Albania/Albania.html
+[2026-12-29 19:24:15.126758] START: Arabic - 1468664664379363542 (Attempt 1/3)
+[2026-12-29 19:24:18.337792] SUCCESS: Arabic
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Arabic/Arabic.html
+[2026-12-29 19:24:21.338339] START: Bosnia - 1468688037440393418 (Attempt 1/3)
+[2026-12-29 19:24:24.596393] SUCCESS: Bosnia
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Bosnia/Bosnia.html
+[2026-12-29 19:24:27.596965] START: Bulgaria - 1468668506760413316 (Attempt 1/3)
+[2026-12-29 19:24:32.019859] SUCCESS: Bulgaria
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Bulgaria/Bulgaria.html
+[2026-12-29 19:24:35.020431] START: Cantonese - 1468670598149443873 (Attempt 1/3)
+[2026-12-29 19:24:39.100677] SUCCESS: Cantonese
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Cantonese/Cantonese.html
+[2026-12-29 19:24:42.101266] START: Czech-Republic - 1469311453982097548 (Attempt 1/3)
+[2026-12-29 19:24:45.165600] SUCCESS: Czech-Republic
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Czech-Republic/Czech-Republic.html
+[2026-12-29 19:24:48.166188] START: Danish - 1469299369172930602 (Attempt 1/3)
+[2026-12-29 19:24:51.797385] SUCCESS: Danish
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Danish/Danish.html
+[2026-12-29 19:24:54.797902] START: Dutch - 1468699673912021187 (Attempt 1/3)
+[2026-12-29 19:24:58.534543] SUCCESS: Dutch
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Dutch/Dutch.html
+[2026-12-29 19:25:01.535197] START: English - 1468663904052973860 (Attempt 1/3)
+[2026-12-29 19:25:07.624223] SUCCESS: English
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/English/English.html
+[2026-12-29 19:25:10.624702] START: Ethiopia - 1559580909395648592 (Attempt 1/3)
+[2026-12-29 19:25:13.323313] SUCCESS: Ethiopia
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Ethiopia/Ethiopia.html
+[2026-12-29 19:25:16.323787] START: Philippines - 1485157310098575411 (Attempt 1/3)
+[2026-12-29 19:25:19.421935] SUCCESS: Philippines
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Philippines/Philippines.html
+[2026-12-29 19:25:22.422365] START: French - 1468673011505959015 (Attempt 1/3)
+[2026-12-29 19:25:25.942998] SUCCESS: French
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/French/French.html
+[2026-12-29 19:25:28.943586] START: Georgia - 1468673458941722747 (Attempt 1/3)
+[2026-12-29 19:25:32.967393] SUCCESS: Georgia
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Georgia/Georgia.html
+[2026-12-29 19:25:35.967951] START: German - 1468674062040699067 (Attempt 1/3)
+[2026-12-29 19:25:40.215792] SUCCESS: German
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/German/German.html
+[2026-12-29 19:25:43.216403] START: Greece - 1469265580610682900 (Attempt 1/3)
+[2026-12-29 19:25:46.205832] SUCCESS: Greece
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Greece/Greece.html
+[2026-12-29 19:25:49.206397] START: Hebrew - 1468674811562561537 (Attempt 1/3)
+[2026-12-29 19:25:52.749987] SUCCESS: Hebrew
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Hebrew/Hebrew.html
+[2026-12-29 19:25:55.750420] START: Hindi - 1468680504793366679 (Attempt 1/3)
+[2026-12-29 19:25:59.078584] SUCCESS: Hindi
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Hindi/Hindi.html
+[2026-12-29 19:26:02.079139] START: Iceland - 1468700560256536607 (Attempt 1/3)
+[2026-12-29 19:26:05.051310] SUCCESS: Iceland
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Iceland/Iceland.html
+[2026-12-29 19:26:08.051841] START: Indonesian - 1485163000196366386 (Attempt 1/3)
+[2026-12-29 19:26:11.072090] SUCCESS: Indonesian
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Indonesian/Indonesian.html
+[2026-12-29 19:26:14.072609] START: Iran - 1468700828830535815 (Attempt 1/3)
+[2026-12-29 19:26:17.702908] SUCCESS: Iran
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Iran/Iran.html
+[2026-12-29 19:26:20.703508] START: Italy - 1468675616361545950 (Attempt 1/3)
+[2026-12-29 19:26:24.215537] SUCCESS: Italy
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Italy/Italy.html
+[2026-12-29 19:26:27.216106] START: Mongolia - 1546323553811566692 (Attempt 1/3)
+[2026-12-29 19:26:30.556673] SUCCESS: Mongolia
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Mongolia/Mongolia.html
+[2026-12-29 19:26:33.557131] START: Norwegian - 1469306852222435550 (Attempt 1/3)
+[2026-12-29 19:26:36.690841] SUCCESS: Norwegian
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Norwegian/Norwegian.html
+[2026-12-29 19:26:39.691345] START: Japan - 1468676162820767876 (Attempt 1/3)
+[2026-12-29 19:26:43.043688] SUCCESS: Japan
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Japan/Japan.html
+[2026-12-29 19:26:46.044270] START: Korea - 1468676714912809011 (Attempt 1/3)
+[2026-12-29 19:26:49.061161] SUCCESS: Korea
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Korea/Korea.html
+[2026-12-29 19:26:52.061756] START: Mandarin - 1468677118471962634 (Attempt 1/3)
+[2026-12-29 19:26:55.333390] SUCCESS: Mandarin
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Mandarin/Mandarin.html
+[2026-12-29 19:26:58.333969] START: Nepal - 1499024100830613626 (Attempt 1/3)
+[2026-12-29 19:27:02.229621] SUCCESS: Nepal
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Nepal/Nepal.html
+[2026-12-29 19:27:05.230262] START: Polish - 1468678367468322880 (Attempt 1/3)
+[2026-12-29 19:27:08.508885] SUCCESS: Polish
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Polish/Polish.html
+[2026-12-29 19:27:11.509392] START: Portuguese-Brazil - 1468680118527459411 (Attempt 1/3)
+[2026-12-29 19:27:14.732532] SUCCESS: Portuguese-Brazil
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Portuguese-Brazil/Portuguese-Brazil.html
+[2026-12-29 19:27:17.733108] START: Sweden - 1478353423907684524 (Attempt 1/3)
+[2026-12-29 19:27:20.837857] SUCCESS: Sweden
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Sweden/Sweden.html
+[2026-12-29 19:27:23.838429] START: Romanian - 1499027604206780446 (Attempt 1/3)
+[2026-12-29 19:27:26.940384] SUCCESS: Romanian
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Romanian/Romanian.html
+[2026-12-29 19:27:29.941088] START: Russian - 1468678809141252171 (Attempt 1/3)
+[2026-12-29 19:27:33.342896] SUCCESS: Russian
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Russian/Russian.html
+[2026-12-29 19:27:36.343420] START: Slovenian - 1538396702208163860 (Attempt 1/3)
+[2026-12-29 19:27:39.167523] SUCCESS: Slovenian
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Slovenian/Slovenian.html
+[2026-12-29 19:27:42.168086] START: Turkey - 1468705199261487104 (Attempt 1/3)
+[2026-12-29 19:27:45.363938] SUCCESS: Turkey
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Turkey/Turkey.html
+[2026-12-29 19:27:48.364701] START: Taiwan - 1470067960738746539 (Attempt 1/3)
+[2026-12-29 19:27:51.639395] SUCCESS: Taiwan
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Taiwan/Taiwan.html
+[2026-12-29 19:27:54.640118] START: Thailand - 1468693931838541964 (Attempt 1/3)
+[2026-12-29 19:27:58.290668] SUCCESS: Thailand
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Thailand/Thailand.html
+[2026-12-29 19:28:01.291555] START: Ukraine - 1468679264395198760 (Attempt 1/3)
+[2026-12-29 19:28:05.162833] SUCCESS: Ukraine
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Ukraine/Ukraine.html
+[2026-12-29 19:28:08.163541] START: Vietnam - 1484976834176225310 (Attempt 1/3)
+[2026-12-29 19:28:11.312034] SUCCESS: Vietnam
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Vietnam/Vietnam.html
+[2026-12-29 19:28:14.312528] START: Zulu - 1468679637071695893 (Attempt 1/3)
+[2026-12-29 19:28:18.797108] SUCCESS: Zulu
+Saved to: /mnt/VAULT/1_Testimony/1_Veilocity_Work/1_DiscordDownloader/Veilocity/Zulu/Zulu.html
+
+===== Discord Export Finished: 2026-12-29 19:28:21.797380 =====
+Completed: 42 | Skipped: 0 | Failed: 0
